@@ -91,8 +91,9 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* DESIGN.md Text Input & Focus Ring */
-.design-input {
+@layer components {
+  /* DESIGN.md Text Input & Focus Ring */
+  .design-input {
   width: 100%;
   background-color: var(--bg-surface);
   color: var(--text-ink);
@@ -228,10 +229,11 @@ body {
   border-color: var(--border-hairline-strong);
 }
 
-.btn-primary:focus-visible,
-.btn-secondary:focus-visible,
-.btn-utility:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 3px var(--color-accent-soft);
-  border-color: var(--color-accent);
+  .btn-primary:focus-visible,
+  .btn-secondary:focus-visible,
+  .btn-utility:focus-visible {
+    outline: none;
+    box-shadow: 0 0 0 3px var(--color-accent-soft);
+    border-color: var(--color-accent);
+  }
 }

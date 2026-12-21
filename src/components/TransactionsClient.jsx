@@ -223,7 +223,7 @@ export default function TransactionsClient({
               placeholder="Search note..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              className="design-input pl-9"
+              className="design-input pl-10"
             />
           </div>
 

@@ -216,7 +216,7 @@ export default function TransactionModal({
                 value={amount}
                 onChange={(e) => setAmount(e.target.value)}
                 required
-                className="design-input font-mono-tech pl-7"
+                className="design-input font-mono-tech pl-8"
               />
             </div>
           </div>
